@@ -34,6 +34,10 @@ När du aktivt väljer att dela (.csv), skriva ut (.pdf) eller spara en säkerhe
 
 Vid frågor om denna integritetspolicy, kontakta Croftersoft via vår kontaktsida eller e-post i Google Play Butik.
 
+6. ANSVARSFRISKRIVNING & TRAFIKSÄKERHET
+
+SpeedView är avsedd som ett kompletterande förarstöd. Gällande vägskyltar och trafikregler gäller alltid före informationen i appen. Hastighetsgränser och fartkameror hämtas från externa datakällor (Trafikverket/OpenStreetMap) och kan avvika vid exempelvis tillfälliga vägarbeten. Föraren bär alltid det fulla ansvaret för fordonets hastighet och säkerhet. Hantera inte appen under körning.
+
 English
 
 
@@ -60,3 +64,9 @@ When you manually choose to share (.csv), print (.pdf), or create a backup file 
 5. Contact
 
 If you have any questions about this Privacy Policy, please contact Croftersoft via our contact page or the developer email listed on Google Play.
+
+6. Disclaimer & Road Safety
+
+SpeedView and SpeedView Pro are provided strictly as supplementary driving aids. As the driver, you are always solely responsible for obeying traffic laws, paying full attention to the road, and adjusting your speed according to posted road signs, weather, and traffic conditions.
+
+Speed limits and speed camera locations are retrieved from external third-party sources (such as the Swedish Transport Administration / Trafikverket and OpenStreetMap) and may be incomplete, outdated, or inaccurate due to temporary roadworks, mobile speed checks, or newly constructed roads. Croftersoft assumes no liability for speeding tickets, fines, inaccuracies, or damages resulting from the use of the App. Never interact with the App or change settings while driving.
