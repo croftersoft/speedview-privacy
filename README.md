@@ -1,7 +1,4 @@
 
-**speedview-privacy**
-
-
 Integritetspolicy / Privacy Policy – SpeedView & SpeedView Pro
 
 Senast uppdaterad / Last updated: 2026-12-08
